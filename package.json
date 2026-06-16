@@ -1,0 +1,65 @@
+{
+  "name": "company-data",
+  "displayName": "Company Data — Revenue, Employees & Credit Score",
+  "description": "Hover over company names to instantly see revenue, employees, credit score, and financial data from 250M+ business records across 48 countries.",
+  "version": "1.0.0",
+  "publisher": "scala-ai",
+  "author": {
+    "name": "Alessandro Binda",
+    "email": "ale@get-scala.com",
+    "url": "https://get-scala.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlessandroBinda/company-data-vscode"
+  },
+  "bugs": {
+    "url": "https://github.com/AlessandroBinda/company-data-vscode/issues"
+  },
+  "homepage": "https://score.get-scala.com",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0d1b4a",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other",
+    "Data Science"
+  ],
+  "keywords": [
+    "company",
+    "financial data",
+    "revenue",
+    "employees",
+    "credit score",
+    "business intelligence",
+    "enrichment",
+    "lookup"
+  ],
+  "activationEvents": [
+    "onCommand:company-data.lookup"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "company-data.lookup",
+        "title": "Company Data: Lookup"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.4.0"
+  }
+}
